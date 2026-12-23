@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volleyball Scoreboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="scoreboard">
+        <header class="header">
+            <h1>LIVE VOLLEYBALL</h1>
+            <div class="status">SET <span id="current-set">1</span></div>
+        </header>
+
+        <div class="teams-container">
+            <!-- Home Team -->
+            <div class="team home">
+                <div class="team-info">
+                    <img src="https://api.dicebear.com/9.x/initials/svg?seed=Home&backgroundColor=00b7af" alt="Home Logo" class="team-logo">
+                    <h2 class="team-name">HOME TIGERS</h2>
+                </div>
+                <div class="sets-won">Sets: <span id="home-sets">0</span></div>
+                <div class="score-box" id="home-score">0</div>
+            </div>
+
+            <div class="divider">
+                <div class="vs">VS</div>
+            </div>
+
+            <!-- Away Team -->
+            <div class="team away">
+                <div class="team-info">
+                    <img src="https://api.dicebear.com/9.x/initials/svg?seed=Away&backgroundColor=10181f" alt="Away Logo" class="team-logo">
+                    <h2 class="team-name">AWAY EAGLES</h2>
+                </div>
+                <div class="sets-won">Sets: <span id="away-sets">0</span></div>
+                <div class="score-box" id="away-score">0</div>
+            </div>
+        </div>
+
+        <div class="recent-events" id="events">
+            <p>Match starting...</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
